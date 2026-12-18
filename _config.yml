@@ -14,6 +14,20 @@ starter_note: 'This is a starter site with one example paper. To make a site lik
 url: "https://collegeville.github.io"
 baseurl: "/papers"
 
+# Each file in _papers/ becomes a page at /papers/<file name>/.
+collections:
+  papers:
+    output: true
+    permalink: /:name/
+defaults:
+  - scope:
+      path: ""
+      type: papers
+    values:
+      layout: paper
+# Show a paper even if its date is in the future.
+future: true
+
 markdown: kramdown
 kramdown:
   input: GFM
