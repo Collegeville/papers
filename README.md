@@ -35,6 +35,8 @@ _config.yml                 site title, intro text, and address
 
 ## Linking to one paper
 
+On the site, click **Copy link** at the bottom of any paper and paste the link wherever you need it.
+
 Every paper has its own page with all of its resources (paper, video, quiz, DOIs and related links) at `https://YOUR-ACCOUNT.github.io/papers/<slug>/`, so one link gives someone everything for that paper. The example's page is https://collegeville.github.io/papers/a-better-lesson/. The slug is the paper's file name in `_papers/`, so renaming that file breaks links people already have.
 
 ## Adding a paper
